@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grafica de funciones</title>
+    <link rel="shortcut icon" href="./img/0738f10f-a99c-494a-b8d4-53a58d0bb443.png" />
+        <link rel="stylesheet" href="css/general.css">
+        <link rel="stylesheet" href="css/grafica.css">
+
+
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+ 
+</head>
+<body >
+  <div id="page-transition" class="page show">
+    <div class="topbar2">
+  <a href="index.html"><img id="logo" class="animate__animated animate__bounce " src="./img/ChatGPT Image 6 ene 2026, 18_45_00.png" alt="logo"></a>
+  <h1 class="arriba">Calcuvar Easy.</h1>
+   </div>
+ <div class="info-grafica animate__animated animate__backInUp">
+  <h3>Guía de uso.</h3>
+  <p>
+    Ingrese una función en términos de <strong>x</strong> y presione <em>Graficar</em>.
+    Observe cómo se comporta la función y utilice las herramientas para analizar
+    su pendiente, crecimiento y puntos relevantes.
+  </p>
+  <ul>
+    <li>Escriba funciones como: <code>x^2</code>, <code>sin(x)</code>, <code>x^3 - 2x</code></li>
+    <li>Analice la forma de la gráfica.</li>
+    <li>Relacione la expresión algebraica con su representación gráfica.</li>
+  </ul>
+</div>
+<div class="section">
+  
+
+ <div id="ggb1" ></div>
+     <div class="parent">
+     <div class="div1"> 
+    
+      <label>Ingrese la funcion a graficar:</label> 
+      <input type="text" id="funcion" class="anima" placeholder="Ejm: x^2-1"></div>
+     <button class="buton1" onclick="graficar()" > Graficar funciones. </button>
+     <button class="buton1" onclick="res()" > Restablecer.  </button>
+     <br><br>
+      </div>
+    <div id="derivar"></div>
+
+</div>
+
+<footer>
+   <p>Proyecto Integrador de Grado  – Cálculo de una Variable</p>
+  <p>Estudiante de ingenieria en sistema </p>
+</footer>
+</div>
+
+</body>
+<script src="./js/transicion.js"></script>
+<script src="./js/graficadefuncione.js"></script>
+</html>

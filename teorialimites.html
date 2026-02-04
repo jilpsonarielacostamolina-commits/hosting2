@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>teorias de limites </title>
+    <link rel="shortcut icon" href="./img/0738f10f-a99c-494a-b8d4-53a58d0bb443.png" />
+        <link rel="stylesheet" href="css/general.css">
+
+
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="css/contenidoseteorias.css">
+</head>
+<body>
+    <div id="page-transition" class="page show">
+    <div class="topbar">
+  <a href="teoriamasvideos.html"><img id="logo" class="animate__animated animate__bounce " src="./img/ChatGPT Image 6 ene 2026, 18_45_00.png" alt="logo"></a>
+  <h1 class="arriba">Calcuvar Easy.</h1>
+  </div>
+  <div class="container">
+    <h1 class="header animate__animated animate__backInLeft">Teoria de Limites.</h1>
+    <div class="section animate__animated animate__backInRight">
+    <h2>¿Que es un Limites?</h2>
+    <p>Un <strong>límite</strong> describe el valor al que se aproxima una <strong> función </strong>(\(f(x)\)) cuando su variable de entrada (\(x\)) se acerca cada vez más a un punto específico (o al infinito), sin necesidad de que la función esté definida en ese punto exacto; es el concepto fundamental que sirve de base para definir la continuidad, la derivada y la integral, revelando el comportamiento de la función cerca de ese valor. </p>
+    <img src="./img/limites.png" alt="limites">
+    <a href="https://www.youtube.com/watch?v=toe4B1ydwY8"><button>Video sobre que son las funciones.</button></a><br><br>
+    <h2>Propiedades de los limites:</h2>
+    <p>Las propiedades de los <strong>límites</strong> son reglas fundamentales del "álgebra de los límites" que permiten simplificar el cálculo de límites complejos aplicando operaciones básicas (suma, resta, multiplicación, división, potencia, raíz) a los límites de funciones individuales, como el Límite de una Suma, Producto, Cociente, o la Multiplicación por una Constante, siendo clave para evaluar funciones polinómicas y racionales, y entender el comportamiento de funciones en puntos críticos o al infinito, como en el caso de las indeterminaciones. </p><br>
+    <ul>
+        <li><strong>Limite de una constante: </strong> el límite de una constante es la constante misma.</li>
+        <img src="./img/limite de una constante.png" alt="limite de una constante">
+        <li><strong>Limite de una variable: </strong> el límite de \(x\) es el valor al que tiende \(x\)</li>
+        <img src="./img/limite de la variable.jpg" alt="limite de variable">
+        <li><strong>Suma/restas  de Lmites: </strong>La suma o restas de límites establece que el límite de la suma/resta de dos o más funciones es igual a la suma/resta de sus límites individuales, siempre y cuando cada uno de esos límites exista y sea finito.</li>
+        <img src="./img/suma de limites.jpg" alt="suma de limites ">
+        <a href="https://www.youtube.com/watch?v=gXELvK_hMdU"><button>Video de sumas/resta de limites</button></a><br><br>
+        <li><strong>Productos de limites: </strong> establecen que el límite de una multiplicación de funciones es el producto de sus límites individuales, siempre que estos existan y tiendan al mismo punto.</li>
+        <img src="./img/propiedad de multiplicacion.PNG" alt="limetes de multiplicacion">
+        <a href="https://www.youtube.com/watch?v=VHU_2q0vTCw"><button>Video explicativo.</button></a><br><br>
+        <li><strong>Limite de un Cociente:</strong> El límite de un cociente (una división de dos funciones) es igual al cociente de sus límites individuales, siempre y cuando el límite del denominador no sea cero; si el denominador tiende a cero y el numerador a un número distinto de cero, el límite es infinito (o no existe), y si ambos tienden a cero, es una indeterminación (0/0) que requiere simplificación o análisis lateral. </li>
+        <img src="./img/cociene de limites.jpg" alt="cociente de limites">
+        <a href="https://www.youtube.com/watch?v=DKZjIm7J0As"><button>Video explicativos.</button></a><br><br>
+        <li><strong>Limite de una potencia.</strong> significa que puedes calcular el límite de la función base y luego elevar ese resultado a la potencia, siempre que la base sea positiva (o para exponentes enteros, se aplica el resultado del límite a la potencia).</li>
+        <img src="./img/limite de una potencia .png" alt="limite de una potencia.">
+        <a href="https://www.youtube.com/watch?v=XRuEcH1kSDw"><button>Video explicativo</button></a><br><br>
+        <li><strong>Limite de una raiz </strong> El límite de una raíz se calcula sustituyendo el valor al que tiende \(x\) directamente en la expresión, pero si resulta en una indeterminación (como \(\frac{0}{0}\) o una raíz de número negativo si el índice es par), se deben usar técnicas algebraicas como la racionalización (multiplicar por el conjugado) para simplificar y eliminar la indeterminación, o dividir por la potencia más alta en límites al infinito para encontrar el valor o determinar si no existe.  </li>
+        <img src="./img/limite de una raiz.jpg" alt="limite de una raiz">
+    </ul><br>
+    <a href="https://www.youtube.com/watch?v=NvckaZD0SCs"><button>Video explicativo.</button></a><br><br>
+    <h2>Limites indeterminados.</h2><br>
+    <p>En el estudio de los límites, se presentan situaciones en las que al sustituir directamente el valor al que tiende la variable se obtiene una forma indeterminada, siendo la más común \(\frac{0}{0}\). En estos casos, es necesario aplicar procedimientos algebraicos adicionales para poder calcular el límite correctamente.</p><br><br>
+    <h2>Límites indeterminados por sustitución directa.</h2><br>
+    <p>Para evaluar un límite, el primer paso siempre es intentar la sustitución directa del valor en la función. Si al reemplazar el valor se obtiene un número real, entonces ese es el valor del límite. Sin embargo, cuando la sustitución produce la expresión 
+\(\frac{0}{0}\), el límite es indeterminado y se debe aplicar otro método.Por ejemplo:</p><br>
+    <ol>
+      <li>Consideremos el límite:</li>
+      <p> $$\lim_{x \to 2} \frac{x - 2}{x^2 - 4}$$</p>
+      <li>Al sustituir directamente X=2, se obtiene:</li>
+      <p>$$\frac{2 - 2}{2^2 - 4} = \frac{0}{0}$$
+</p>
+    </ol>
+    <p>Esto indica que el límite es indeterminado y no puede resolverse directamente.</p><br><br>
+    <h2>Solucion de limites indeterminados por factorizacion.</h2>
+    <p>Uno de los métodos más utilizados para resolver límites indeterminados es la factorización. Este procedimiento consiste en factorizar el numerador y/o el denominador con el objetivo de simplificar la expresión y eliminar la causa de la indeterminación.</p><br>
+    <ol>
+      <li>Volviendo al ejemplo anterior:</li>
+      <p> $$\lim_{x \to 2} \frac{x - 2}{x^2 - 4}$$</p>
+      <li>Factorizamos el denominador:</li>
+      <p> $$x^2 - 4 = (x - 2)(x + 2)$$</p>
+      <li>Reescribimos el límite con la factorización:</li>
+      <p> $$\lim_{x \to 2} \frac{x - 2}{(x - 2)(x + 2)}$$</p>
+      <li>Cancelamos el factor común \(x - 2\):</li>
+      <p> $$\lim_{x \to 2} \frac{1}{x + 2}$$</p>
+      <li>Ahora, sustituimos \(x = 2\) en la expresión simplificada:</li>
+      <p> $$\frac{1}{2 + 2} = \frac{1}{4}$$</p><br><br>
+    <h2>Casos de factorizacion mas usados:</h2><br>
+    <ul>
+      <li><strong> Factor comun :</strong></li><br>
+      <p>consiste en identificar y extraer el elemento (número, letra o polinomio) que se repite en todos los términos de una expresión algebraica, reescribiéndola como un producto, y es el proceso inverso a la propiedad distributiva. <strong>Ejemplo:</strong></p><br>
+      <img src="./img/factor comun.png" alt="factor comun">
+      <a href="https://www.youtube.com/watch?v=JykzgGwCBoE"><button>Video explicativo del ejercicio.</button></a><br><br>
+      <li><strong>Diferencia o sumas de cuadrados:</strong></li><br>
+      <p>Se aplica cuando tienes dos términos que son cuadrados perfectos y están separados por un signo negativo, y su proceso consiste en encontrar las raíces cuadradas de ambos términos y escribirlas en dos paréntesis, uno con suma y otro con resta.<strong>Ejemplo:</strong></p><br> 
+      <img src="./img/diferencia de cuadrados .png " alt="diferencia de cuadrados"><br>
+      <a href="https://www.youtube.com/watch?v=h9lEAU5-CSg&list=PLeySRPnY35dG9t51yT4nCwQEtWwCwvBwn&index=7"><button>Video explicativo del ejercicio.</button></a><br><br>
+      <li><strong>Trinomio de la forma \( x^2 \)+bx+c:</strong></li><br>
+      <p> El trinomio debe tener el primer término con coeficiente 1, el segundo término con la raíz cuadrada del primero, y un tercer término independiente.<strong>Ejemplo:</strong> </p>
+      <img src="./img/trinomio 1.png" alt="trinomio 1"><br>
+      <a href="https://www.youtube.com/watch?v=-G00rN5_bXU&list=PLeySRPnY35dG9t51yT4nCwQEtWwCwvBwn&index=9"><button>Video explicativo del ejercicio.</button></a><br><br>
+      <li><strong>Trinomio de la forma a\( x^2 \)+bx+c:</strong></li><br>
+      <p>se factoriza encontrando dos números que multiplicados den \(ac\) y sumados den \(b\), reescribiendo el término \(bx\) y luego factorizando por agrupación, o usando el método del aspa (o tijera) para encontrar los factores correctos. </p>
+      <img src="./img/trinomio 2.png" alt="trinomio 2"><br>
+      <a href="https://www.youtube.com/watch?v=yAy-cSuSKFc&list=PLeySRPnY35dG9t51yT4nCwQEtWwCwvBwn&index=10"><button>Video explicativo del ejercicio.</button></a>
+    </ul><br><br>
+    <h2>Casos donde se factoriza en el dividendo y en el divisor.</h2><br>
+    <p>En algunos casos, para resolver límites indeterminados, es necesario factorizar tanto el numerador (dividendo) como el denominador (divisor) de una función racional. Esto se hace para simplificar la expresión y eliminar factores comunes que causan la indeterminación.</p><br>
+   <div class="section">
+    <ul>
+      <li><a href="https://www.youtube.com/watch?v=hivb5XPiFxc&list=PLeySRPnY35dG9t51yT4nCwQEtWwCwvBwn&index=11"><button>Video de ejercicio usando diferencia de cuadrados y factor comun.</button></a></li><br>
+      <li><a href="https://www.youtube.com/watch?v=1Z6c7hr85bU&list=PLeySRPnY35dG9t51yT4nCwQEtWwCwvBwn&index=12"><button>video de factorizacion con factor comun y Trinomio de la forma \( x^2 \)+bx+c.</button></a></li><br>
+      <li><a href="https://www.youtube.com/watch?v=vPjb214aauI&list=PLeySRPnY35dG9t51yT4nCwQEtWwCwvBwn&index=13"><button>Video donde se aplica los caso de diferencia de cuadrados y Trinomio de la forma \( x^2 \)+bx+c</button></a></li><br>
+      <li><a href="https://www.youtube.com/watch?v=MLWegaDQ8G8&list=PLeySRPnY35dG9t51yT4nCwQEtWwCwvBwn&index=14"><button>Video donde se usa la diferencia de cuadrados y trinomio de la forma a\( x^2 \)+bx+c. </button></a></li><br>
+      <li><a href="https://www.youtube.com/watch?v=kDxAD9cYlxU&list=PLeySRPnY35dG9t51yT4nCwQEtWwCwvBwn&index=15"></a><button>Video donde se factoriza por Trinomio de la forma a\( x^2 \)+bx+c y por factor comun. </button></li><br>
+      <li><a href="https://www.youtube.com/watch?v=KTtl3avJ9Qc&list=PLeySRPnY35dG9t51yT4nCwQEtWwCwvBwn&index=16"><button>Video donde se factoriza por Trinomio de la forma a\( x^2 \)+bx+c y \( x^2 \)+bx+c </button></a></li>
+    </ul><br><br>
+  </div>
+    <h2>Solucion de limites por racianalizacion.</h2>
+    <p>La racionalización es una técnica utilizada para resolver límites indeterminados que involucran raíces cuadradas. Consiste en multiplicar y dividir la expresión por el conjugado de la parte que contiene la raíz, con el objetivo de eliminar la raíz del denominador o numerador y simplificar la expresión.</p><br>
+    <p><strong>Ejemplos:</strong></p><br>
+    <ul>
+      <li><strong> Ejemplo 1:</strong></li>
+      <img src="./img/racionalizacion caso 1.png" alt="racionalizacion caso 1"><br>
+      <a href="https://www.youtube.com/watch?v=7c4wBd2Iko8&list=PLeySRPnY35dG9t51yT4nCwQEtWwCwvBwn&index=17"><button>Video explicativo.</button></a><br><br>
+      <li><strong>Ejemplo 2:</strong></li>
+      <img src="./img/caso de racionalizacion 2.png" alt="racianalizacion caso 2"><br>
+      <a href="https://www.youtube.com/watch?v=O4Hl-rXDNsY&list=PLeySRPnY35dG9t51yT4nCwQEtWwCwvBwn&index=18"><button>Video explicativo.</button></a>
+    </ul>
+    </div>
+  </div>
+
+
+
+
+    </div>
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+
+  <script src="./js/transicion.js"></script>
+</body>
+<footer>
+  
+    
+ 
+  <p>Proyecto Integrador de Grado  – Cálculo de una Variable</p>
+  <p>Estudiante de ingenieria en sistema </p>
+</footer>
+</html>

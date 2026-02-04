@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calctutor - Tu Asistente de cálculo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/chatbot-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="shortcut icon" href="./img/0738f10f-a99c-494a-b8d4-53a58d0bb443.png" />
+
+    <!-- ✅ MathJax DEBE IR AQUÍ EN EL HEAD -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true,
+                processEnvironments: true
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            },
+            startup: {
+                ready: () => {
+                    console.log('✅ MathJax cargado y listo');
+                    MathJax.startup.defaultReady();
+                }
+            }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+
+</head>
+<body>
+  
+    <div id="page-transition" class="page show"> 
+      <div class="topbar2">
+  <a href="index.html"><img id="logo" class="animate__animated animate__bounce " src="./img/ChatGPT Image 6 ene 2026, 18_45_00.png" alt="logo"></a>
+  <h1 class="arriba">Calcuvar Easy.</h1>
+  </div>   
+    <div class="container main-container">
+         
+        <div class="chat-intro">
+            <h1><i class="fas fa-robot"></i> calctutor</h1>
+            <p>Tu asistente de calculo inteligente con IA</p>
+        </div>
+        
+        <div class="chat-container">
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot-message">
+                    
+                    
+                </div>
+            </div>
+            
+            <div class="typing-indicator-container">
+                 <div class="message bot-message typing-indicator" id="typing-indicator">
+                    <div class="avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <span class="typing-dot"></span>
+                        <span class="typing-dot"></span>
+                        <span class="typing-dot"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="predefined-questions-container">
+                 <div class="predefined-questions">
+                    <button class="predefined-question">Dame un ejercicio para practicar.</button>
+                    <button class="predefined-question">¿como se resuelve una ecuacion cuadratica?</button>
+                    <button class="predefined-question">¿Que es un limite ?</button>
+                    <button class="predefined-question">¿Que es una derivada ?</button>
+
+                </div>
+            </div>
+            
+            <div class="chat-input">
+                <div class="file-input-container">
+                    <label for="file-input" class="file-input-label" title="Analizar imagen de comida">
+                        <i class="fas fa-camera"></i>
+                    </label>
+                    <input type="file" id="file-input" accept="image/*" capture="environment">
+                </div>
+                <input type="text" id="message-input" placeholder="Escribe tu pregunta..." autocomplete="off">
+                <button id="send-button" title="Enviar mensaje">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+               
+            </div>
+        </div>
+    </div>
+    
+    
+    
+    <script src="./js/transicion.js"></script>
+    
+
+
+    <script src="js/chatbot.js"></script>
+    <footer>
+  
+ 
+  <p>Proyecto Integrador de Grado  – Cálculo de una Variable</p>
+  <p>Estudiante de ingenieria en sistema </p>
+
+</footer>
+</div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</html>
